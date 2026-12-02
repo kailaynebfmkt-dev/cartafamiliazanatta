@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Carta de Vinhos &amp; Drinks · Família Zanatta Restaurante</title>
+<meta name="description" content="Carta de vinhos e drinks do Família Zanatta Restaurante: drinks autorais, clássicos, sem álcool, destilados e uma seleção de tintos, brancos, rosés e espumantes.">
+<meta name="theme-color" content="#0B1F1B">
+<meta property="og:title" content="Carta de Vinhos &amp; Drinks · Família Zanatta Restaurante">
+<meta property="og:description" content="Drinks autorais, clássicos e uma seleção de vinhos, em 360°.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:image" content="img/logo.png">
+<link rel="icon" type="image/png" href="img/logo.png">
+<link rel="preload" href="fonts/cinzel-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/cormorant-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/logo.webp" as="image" type="image/webp">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+<!-- Elementos da marca: estrela e filete dourado com ornamento central -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="ouro" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A67C2E"/><stop offset=".5" stop-color="#D4AF5A"/><stop offset="1" stop-color="#F2DC8E"/>
+    </linearGradient>
+    <linearGradient id="ouroL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A67C2E" stop-opacity="0"/><stop offset=".45" stop-color="#D4AF5A"/><stop offset="1" stop-color="#F2DC8E"/>
+    </linearGradient>
+    <linearGradient id="ouroR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F2DC8E"/><stop offset=".55" stop-color="#D4AF5A"/><stop offset="1" stop-color="#A67C2E" stop-opacity="0"/>
+    </linearGradient>
+    <symbol id="estrela" viewBox="0 0 24 24">
+      <path d="M12 1.5l3.1 6.9 7.4.8-5.5 5 1.6 7.4L12 17.8 5.4 21.6 7 14.2 1.5 9.2l7.4-.8z" fill="url(#ouro)"/>
+    </symbol>
+    <symbol id="filete" viewBox="0 0 400 24">
+      <rect x="0" y="11.4" width="168" height="1.2" fill="url(#ouroL)"/>
+      <rect x="232" y="11.4" width="168" height="1.2" fill="url(#ouroR)"/>
+      <path d="M200 3.5 208.5 12 200 20.5 191.5 12Z" fill="none" stroke="url(#ouro)" stroke-width="1.2"/>
+      <path d="M200 8 204 12 200 16 196 12Z" fill="url(#ouro)"/>
+      <path d="M181 7.5 186 12 181 16.5 176 12Z M219 7.5 224 12 219 16.5 214 12Z" fill="none" stroke="url(#ouro)" stroke-width="1"/>
+      <circle cx="168" cy="12" r="1.6" fill="url(#ouro)"/><circle cx="232" cy="12" r="1.6" fill="url(#ouro)"/>
+    </symbol>
+  </defs>
+</svg>
+
+<noscript><p style="padding:2rem;text-align:center;color:#F3EEDF">Para ver a carta, ative o JavaScript do navegador.</p></noscript>
+
+<!-- ABERTURA -->
+<header class="abertura" id="abertura">
+  <div class="poeira" id="poeira" aria-hidden="true"></div>
+  <img class="abertura__logo" src="img/logo.webp" width="497" height="231" alt="Família Zanatta Restaurante" fetchpriority="high">
+  <h1 class="abertura__frase brilho">Carta de Vinhos &amp; Drinks</h1>
+  <a class="abertura__rolar" href="#conteudo" aria-label="Rolar para ver a carta">
+    <span>Role para explorar</span>
+    <i aria-hidden="true"></i>
+  </a>
+</header>
+
+<!-- MENU DE CATEGORIAS -->
+<nav class="abas" id="abas" aria-label="Categorias da carta">
+  <div class="abas__trilho" id="abasTrilho" role="tablist"></div>
+</nav>
+
+<main id="conteudo"></main>
+
+<footer class="rodape">
+  <div class="divisor" aria-hidden="true">
+    <div class="estrelas"><svg><use href="#estrela"/></svg><svg><use href="#estrela"/></svg><svg><use href="#estrela"/></svg><svg><use href="#estrela"/></svg><svg><use href="#estrela"/></svg></div>
+    <svg class="filete" viewBox="0 0 400 24"><use href="#filete"/></svg>
+  </div>
+  <p class="rodape__nome">Família Zanatta</p>
+  <p class="rodape__sub">Restaurante</p>
+  <p class="rodape__aviso">Venda e consumo de bebidas alcoólicas proibidos para menores de 18 anos.<br>Beba com moderação. Se dirigir, não beba.</p>
+</footer>
+
+<!-- TELA DE DESTAQUE (360°) -->
+<div class="destaque" id="destaque" role="dialog" aria-modal="true" aria-labelledby="dNome" hidden>
+  <button class="destaque__voltar" id="dVoltar" type="button">
+    <svg viewBox="0 0 24 12" aria-hidden="true"><path d="M23 6H2M7 1 2 6l5 5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+    <span>Voltar à carta</span>
+  </button>
+
+  <div class="palco" id="palco">
+    <div class="palco__caixa" id="palcoCaixa">
+      <div class="palco__piso" aria-hidden="true"></div>
+      <div class="palco__zoom" id="palcoZoom">
+        <canvas id="dTela" width="720" height="900" role="img" aria-label=""></canvas>
+      </div>
+    </div>
+    <div class="palco__carga" id="dCarga" aria-hidden="true"><i id="dCargaBarra"></i></div>
+    <p class="palco__dica" id="dDica"></p>
+  </div>
+
+  <div class="info" id="dInfo">
+    <p class="info__cat" id="dCat"></p>
+    <h2 class="info__nome brilho" id="dNome"></h2>
+    <p class="info__resumo" id="dResumo"></p>
+    <div class="divisor divisor--mini" aria-hidden="true"><svg class="filete" viewBox="0 0 400 24"><use href="#filete"/></svg></div>
+    <p class="info__desc" id="dDesc"></p>
+    <h3 class="info__rotulo">Ingredientes</h3>
+    <ul class="info__ingr" id="dIngr"></ul>
+    <div class="info__linha">
+      <div>
+        <h3 class="info__rotulo">Teor alcoólico</h3>
+        <p class="info__teor" id="dTeor"></p>
+      </div>
+      <div class="info__precos" id="dPrecos"></div>
+    </div>
+  </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
